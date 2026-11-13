@@ -4,11 +4,11 @@ class Workflow < Formula
   desc "Run your Jira, Git forge and messaging workflow, in the terminal or a browser"
   homepage "https://github.com/jacob-delgado/workflow"
   if OS.mac?
-    url "https://github.com/jacob-delgado/workflow/releases/download/v0.13.3/workflow_darwin_arm64"
-    sha256 "eaa5b41b1f24edb1925edf32a09d185c3919cfb07ff71f3433a0966833a767c8"
+    url "https://github.com/jacob-delgado/workflow/releases/download/v0.14.0/workflow_darwin_arm64"
+    sha256 "7833d821c24f0dc86d9eaf3e7df8e249933e6e20e6553ea925b573ba454a6cc6"
   else
-    url "https://github.com/jacob-delgado/workflow/releases/download/v0.13.3/workflow_linux_amd64"
-    sha256 "862b6fb5a99525863aad062004db3d312873169932692d32dd5d93716f035adb"
+    url "https://github.com/jacob-delgado/workflow/releases/download/v0.14.0/workflow_linux_amd64"
+    sha256 "5931e46cb830118579a9ee69afe16b1530d86cfbc65b608a566855258258bdcd"
   end
   license "Apache-2.0"
 
